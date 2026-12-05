@@ -1,3 +1,5 @@
 delivery_brief.md
 __pycache__/
 *.pyc
+evidence/submit_*.py
+solution_text.txt
